@@ -50,17 +50,13 @@
 ## Instructions d'installation
 1. Clonez le répertoire GIT :
     ```bash
-    git clone https://github.com/cpe-lyon/tp-space-invaders-picard-rossiaud.git
+    git clone https://github.com/Raphouman/SpaceInvaders.git
     ```
-2. Accédez au répertoire du projet :
-    ```bash
-    cd tp-space-invaders-picard-rossiaud
-    ```
-3. Installez les dépendances requises :
+2. Installez les dépendances requises :
     ```bash
     pip install -r requirements.txt
     ```
-4. Lancez le jeu :
+3. Lancez le jeu :
     ```bash
     python main.py
     ```
